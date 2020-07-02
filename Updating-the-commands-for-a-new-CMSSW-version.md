@@ -63,6 +63,6 @@ cmsDriver.py step2 --conditions auto:phase2_realistic_T15 -s DIGI:pdigi_valid,L1
 
 cmsDriver.py step3 --conditions auto:phase2_realistic_T15 -s RAW2DIGI,L1Reco,RECO,RECOSIM,PAT,VALIDATION:@phase2Validation+@miniAODValidation,DQM:@phase2+@miniAODDQM --datatier GEN-SIM-RECO,MINIAODSIM,DQMIO -n 10 --geometry Extended2026D57 --era Phase2C9 --eventcontent FEVTDEBUGHLT,MINIAODSIM,DQM --filein file:step2.root --fileout file:step3.root
 ```
-Notice that --no_exec is not kept. 
+Notice that ```--no_exec``` is not kept. 
 
-These 4 commands should be cross checked with the commands that are hard-coded in the step#.py scripts. Usually the only options that might need editing are the conditions and era. 
+These 4 commands should be cross checked with the commands that are hard-coded in the ```step#.py``` scripts. Usually the only options that might need editing are the conditions and era. 
